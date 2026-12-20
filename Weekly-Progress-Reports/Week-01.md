@@ -1,5 +1,3 @@
-<img width="1919" height="1031" alt="image" src="https://github.com/user-attachments/assets/2d8035af-97a0-451f-be82-1394d36892b6" /># WEEKLY CAPSTONE PROJECT PROGRESS REPORT
-
 **Project Title:** AI-Based Road Inspection & Pothole Mapping System  
 **Week Number:** 01  
 **Start Date:** 15 December 2026  
@@ -52,13 +50,13 @@
 
 Evidence 1: GitHub Repository Setup
 
-[Insert Screenshot 1]
+<img width="1916" height="1033" alt="Screenshot 2026-12-21 003940" src="https://github.com/user-attachments/assets/76dea6ac-15fd-4226-830f-3c2ef4909cc4" />
 
 Figure 1: GitHub repository created for the capstone project.
 
 Evidence 2: Initial README Preparation
 
-[Insert Screenshot 2]
+<img width="1918" height="1027" alt="Screenshot 2026-12-21 003958" src="https://github.com/user-attachments/assets/1bf9fb09-dac0-4ae7-ae6e-8f43b446eac2" />
 
 Figure 2: Initial project documentation prepared in README.md.
 
