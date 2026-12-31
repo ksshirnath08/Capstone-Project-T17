@@ -1,0 +1,599 @@
+/* =====================================
+   MANAGE INSPECTORS
+   ADMIN DASHBOARD COMMON DESIGN
+===================================== */
+
+@import "./AdminDashboard.css";
+
+
+/* PAGE HEADING */
+
+.mi-page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.mi-page-heading h1 {
+  font-size: 23px;
+  font-weight: 800;
+  color: #102b5c;
+  margin-bottom: 8px;
+}
+
+.mi-page-heading p {
+  color: #8492a9;
+  font-size: 12px;
+}
+
+.mi-add-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 18px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(90deg, #0878f9, #0753c7);
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.mi-add-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 100, 255, 0.2);
+}
+
+
+/* STATISTICS */
+
+.mi-stats {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 0;
+}
+
+.mi-stats .stat-card {
+  min-height: 140px;
+}
+
+
+/* TABLE SECTION */
+
+.mi-table-section {
+  margin-bottom: 25px;
+}
+
+.mi-record-count {
+  padding: 8px 13px;
+  border-radius: 8px;
+  background: #e3efff;
+  color: #0874e8;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+
+/* SEARCH AND FILTER */
+
+.mi-filter-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.mi-search-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 350px;
+  padding: 11px 14px;
+  background: #f5f8fd;
+  border: 1px solid #e5eaf2;
+  border-radius: 9px;
+  color: #8392aa;
+}
+
+.mi-search-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #263c60;
+  font-size: 11px;
+}
+
+.mi-search-box input::placeholder {
+  color: #9aa7b9;
+}
+
+.mi-status-filter {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 13px;
+  border: 1px solid #e5eaf2;
+  background: #f5f8fd;
+  border-radius: 9px;
+  color: #0874e8;
+}
+
+.mi-status-filter select {
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #526584;
+  font-family: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+
+/* INSPECTOR INFORMATION */
+
+.mi-table-responsive table {
+  min-width: 1050px;
+}
+
+.mi-table-responsive th,
+.mi-table-responsive td {
+  padding: 15px 12px;
+}
+
+.mi-inspector-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 145px;
+}
+
+.mi-inspector-avatar {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: #e3efff;
+  color: #0874e8;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.mi-inspector-info strong {
+  color: #263c60;
+  font-size: 11px;
+}
+
+.mi-inspector-id {
+  color: #0874e8 !important;
+  font-weight: 700;
+}
+
+.mi-contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.mi-contact-info span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #71819b;
+  font-size: 10px;
+}
+
+.mi-contact-info svg {
+  color: #0874e8;
+  flex-shrink: 0;
+}
+
+
+/* ACTION BUTTONS */
+
+.mi-action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.mi-view-button,
+.mi-status-button,
+.mi-delete-button {
+  width: 31px;
+  height: 31px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.mi-view-button {
+  color: #0874e8;
+  background: #e3efff;
+  border: 1px solid #d5e6ff;
+}
+
+.mi-view-button:hover {
+  background: #0874e8;
+  color: white;
+}
+
+.mi-status-button {
+  color: #d28b19;
+  background: #fff7e7;
+  border: 1px solid #ffe9bb;
+}
+
+.mi-status-button:hover {
+  background: #d28b19;
+  color: white;
+}
+
+.mi-delete-button {
+  color: #e65b5b;
+  background: #fff0f0;
+  border: 1px solid #ffdddd;
+}
+
+.mi-delete-button:hover {
+  background: #e65b5b;
+  color: white;
+}
+
+.mi-no-records {
+  text-align: center !important;
+  padding: 35px !important;
+  color: #8492a9 !important;
+  font-size: 13px !important;
+}
+
+
+/* MODALS */
+
+.mi-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: rgba(5, 20, 48, 0.55);
+  overflow-y: auto;
+}
+
+.mi-modal {
+  width: 100%;
+  max-width: 480px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 25px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.15);
+  animation: miModalShow 0.25s ease;
+}
+
+@keyframes miModalShow {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.mi-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-bottom: 18px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.mi-modal-header h3 {
+  font-size: 17px;
+  color: #102b5c;
+  margin-bottom: 6px;
+}
+
+.mi-modal-header p {
+  color: #8996aa;
+  font-size: 11px;
+}
+
+.mi-modal-header button {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  border-radius: 8px;
+  background: #f3f6fc;
+  color: #526584;
+  cursor: pointer;
+}
+
+
+/* FORM */
+
+.mi-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.mi-form-group label {
+  color: #263c60;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.mi-form-group input {
+  width: 100%;
+  padding: 12px 13px;
+  border: 1px solid #e1e8f2;
+  border-radius: 8px;
+  outline: none;
+  color: #263c60;
+  background: #f8faff;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.mi-form-group input:focus {
+  border-color: #0874e8;
+  box-shadow: 0 0 0 3px rgba(8, 116, 232, 0.08);
+}
+
+.mi-form-group input::placeholder {
+  color: #a1adbd;
+}
+
+
+/* MODAL BUTTONS */
+
+.mi-form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.mi-cancel-button,
+.mi-submit-button,
+.mi-confirm-delete {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.mi-cancel-button {
+  background: #f3f6fc;
+  color: #526584;
+  border: 1px solid #e5eaf2;
+}
+
+.mi-submit-button {
+  background: linear-gradient(90deg, #0878f9, #0753c7);
+  color: white;
+  border: none;
+}
+
+.mi-submit-button:hover {
+  box-shadow: 0 5px 15px rgba(0, 100, 255, 0.2);
+}
+
+.mi-modal-close {
+  width: 100%;
+  margin-top: 20px;
+}
+
+
+/* VIEW PROFILE MODAL */
+
+.mi-view-modal {
+  max-width: 430px;
+}
+
+.mi-profile-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 5px 0 22px;
+  border-bottom: 1px solid #edf0f5;
+  margin-bottom: 10px;
+}
+
+.mi-large-avatar {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 12px;
+  border-radius: 50%;
+  background: #e3efff;
+  color: #0874e8;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.mi-profile-heading h3 {
+  color: #102b5c;
+  font-size: 17px;
+  margin-bottom: 5px;
+}
+
+.mi-profile-heading p {
+  color: #8996aa;
+  font-size: 11px;
+  margin-bottom: 10px;
+}
+
+.mi-detail-row {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px 0;
+  border-bottom: 1px solid #edf0f5;
+  color: #0874e8;
+}
+
+.mi-detail-row div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.mi-detail-row span {
+  color: #8996aa;
+  font-size: 10px;
+}
+
+.mi-detail-row strong {
+  color: #263c60;
+  font-size: 12px;
+}
+
+
+/* DELETE MODAL */
+
+.mi-delete-modal {
+  max-width: 390px;
+  text-align: center;
+  padding: 30px;
+}
+
+.mi-delete-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff0f0;
+  color: #e65b5b;
+  border-radius: 50%;
+}
+
+.mi-delete-modal h3 {
+  color: #102b5c;
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.mi-delete-modal > p {
+  color: #8996aa;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.mi-confirm-delete {
+  background: #e65b5b;
+  color: white;
+  border: 1px solid #e65b5b;
+}
+
+
+/* MOBILE SIDEBAR */
+
+.mi-sidebar-open {
+  transform: translateX(0) !important;
+}
+
+.mi-sidebar-overlay {
+  display: none;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  .mi-page-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .mi-add-button {
+    width: 100%;
+  }
+
+  .mi-filter-row {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .mi-search-box {
+    width: 100%;
+  }
+
+  .mi-status-filter {
+    width: 100%;
+  }
+
+  .mi-status-filter select {
+    flex: 1;
+  }
+
+  .mi-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mi-sidebar-overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 99;
+    background: rgba(0, 0, 0, 0.45);
+  }
+
+  .mi-page .admin-sidebar {
+    z-index: 101;
+  }
+
+  .mi-content {
+    padding: 17px;
+  }
+
+}
+
+@media (max-width: 420px) {
+
+  .mi-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .mi-page-heading h1 {
+    font-size: 19px;
+  }
+
+  .mi-modal {
+    padding: 18px;
+  }
+
+  .mi-form-actions {
+    flex-direction: column;
+  }
+
+}

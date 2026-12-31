@@ -1,0 +1,228 @@
+.admin-signup-page {
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  font-family: "Segoe UI", sans-serif;
+  background-image: url("../../assets/road1.webp");
+  background-size: cover;
+  background-position: center;
+}
+
+.admin-signup-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(8, 20, 30, 0.80);
+}
+
+.admin-signup-back {
+  position: absolute;
+  top: 25px;
+  left: 35px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.admin-signup-container {
+  width: 100%;
+  max-width: 490px;
+  position: relative;
+  z-index: 2;
+}
+
+.admin-signup-card {
+  background: white;
+  padding: 32px 38px;
+  border-radius: 18px;
+  box-shadow: 0 15px 45px rgba(0,0,0,0.3);
+}
+
+.admin-signup-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.admin-signup-logo {
+  width: 45px;
+  height: 45px;
+  background: #e8f1ff;
+  color: #2466b2;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.admin-signup-brand h2 {
+  color: #172b3b;
+  font-size: 23px;
+  margin: 0;
+}
+
+.admin-signup-brand h2 span {
+  color: #2466b2;
+}
+
+.admin-signup-heading {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.admin-signup-icon {
+  width: 55px;
+  height: 55px;
+  margin: auto auto 12px;
+  background: #e8f1ff;
+  color: #2466b2;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.admin-signup-heading h1 {
+  color: #172b3b;
+  font-size: 23px;
+  margin: 0 0 8px;
+}
+
+.admin-signup-heading p {
+  color: #77838d;
+  font-size: 13px;
+  margin: 0;
+}
+
+.admin-signup-field {
+  margin-bottom: 17px;
+}
+
+.admin-signup-field label {
+  display: block;
+  color: #263746;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+.admin-signup-input {
+  height: 47px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 0 13px;
+  border: 1px solid #dce4e8;
+  border-radius: 9px;
+  color: #2466b2;
+}
+
+.admin-signup-input:focus-within {
+  border-color: #2466b2;
+  box-shadow: 0 0 0 3px rgba(36,102,178,0.1);
+}
+
+.admin-signup-input input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #263746;
+  font-size: 13px;
+}
+
+.admin-signup-input input::placeholder {
+  color: #a3adb5;
+}
+
+.admin-signup-eye {
+  border: none;
+  background: transparent;
+  color: #77838d;
+  cursor: pointer;
+  display: flex;
+}
+
+.admin-signup-submit {
+  width: 100%;
+  height: 49px;
+  border: none;
+  border-radius: 9px;
+  margin-top: 8px;
+  background: #2466b2;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.admin-signup-submit:hover {
+  background: #194e8d;
+  transform: translateY(-2px);
+}
+
+.admin-signup-login {
+  text-align: center;
+  color: #77838d;
+  font-size: 13px;
+  margin-top: 22px;
+}
+
+.admin-signup-login a {
+  color: #2466b2;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.admin-signup-security {
+  border-top: 1px solid #edf0f2;
+  margin-top: 22px;
+  padding-top: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  color: #2466b2;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.admin-signup-footer {
+  text-align: center;
+  color: white;
+  font-size: 11px;
+  margin-top: 20px;
+}
+
+@media (max-width: 520px) {
+  .admin-signup-page {
+    padding: 75px 15px 30px;
+  }
+
+  .admin-signup-back {
+    top: 20px;
+    left: 18px;
+  }
+
+  .admin-signup-card {
+    padding: 27px 22px;
+  }
+
+  .admin-signup-heading h1 {
+    font-size: 20px;
+  }
+}

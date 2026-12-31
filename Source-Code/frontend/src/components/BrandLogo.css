@@ -1,0 +1,87 @@
+.pg-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  font-family: "Poppins", Arial, sans-serif;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.pg-logo--column {
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pg-logo__mark {
+  display: block;
+  flex-shrink: 0;
+}
+
+.pg-logo__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+  text-align: left;
+}
+
+.pg-logo__title {
+  font-weight: 800;
+  letter-spacing: -0.25px;
+  white-space: nowrap;
+}
+
+.pg-logo--sm .pg-logo__title {
+  font-size: 16.5px;
+}
+
+.pg-logo--md .pg-logo__title {
+  font-size: 19px;
+}
+
+.pg-logo--lg .pg-logo__title {
+  font-size: 22px;
+}
+
+.pg-logo--light .pg-logo__title {
+  color: #ffffff;
+}
+
+.pg-logo--light .pg-logo__accent {
+  color: #93c5fd;
+}
+
+.pg-logo--light .pg-logo__subtitle {
+  color: #bfdbfe;
+}
+
+.pg-logo--dark .pg-logo__title {
+  color: #0b2559;
+}
+
+.pg-logo--dark .pg-logo__accent {
+  color: #1d63dc;
+}
+
+.pg-logo--dark .pg-logo__subtitle {
+  color: #475569;
+}
+
+.pg-logo__subtitle {
+  margin-top: 3px;
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.pg-logo--inspector .pg-logo__subtitle {
+  color: #a7f3d0;
+}
+
+.pg-logo--tagline .pg-logo__subtitle {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  text-transform: none;
+}
